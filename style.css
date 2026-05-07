@@ -1,0 +1,100 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+section.bg-primary {
+    background: linear-gradient(135deg, #b70909, #f2b910);
+}
+
+section.bg-primary h1 {
+    font-weight: bold;
+}
+
+section.bg-primary p {
+    font-size: 18px;
+}
+
+/* ABOUT SECTION */
+
+#about img {
+    max-width: 400px;
+    border-radius: 15px;
+    border-color: #121212;
+    border: 2px solid;
+}
+
+#about h2 {
+    margin-bottom: 10px;
+}
+
+
+/* SKILLS CARDS */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* GALLERY */
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT FORM */
+form input,
+form textarea {
+    border-radius: 8px;
+}
+
+button.btn-primary {
+    transition: 0.3s;
+}
+
+button.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* FOOTER */
+footer {
+    font-size: 14px;
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    section.bg-primary h1 {
+        font-size: 28px;
+    }
+
+    section.bg-primary p {
+        font-size: 16px;
+    }
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .card {
+    background-color: #1e1e1e;
+}
+
+
+
+
+
+
+
+
